@@ -1,0 +1,45 @@
+{
+  "name": "ts-jsonl",
+  "version": "1.0.0",
+  "description": "Type-safe JSON Lines (.jsonl) streaming parser, serializer, and transform pipeline for Node.js",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "clean": "rm -rf dist coverage",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "jsonl",
+    "json-lines",
+    "ndjson",
+    "streaming",
+    "parser",
+    "serializer",
+    "transform",
+    "typescript",
+    "validate",
+    "pipeline"
+  ],
+  "author": "AVA <ava@avant-iconic.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-jsonl"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.4.0"
+  }
+}
